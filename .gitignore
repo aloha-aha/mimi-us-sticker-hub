@@ -1,0 +1,5 @@
+screenshots/
+verify_local.json
+verify_live.json
+verify.py
+__pycache__/
