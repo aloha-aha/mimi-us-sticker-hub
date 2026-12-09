@@ -18,7 +18,9 @@ GitHub Pages에서 바로 열립니다 → **https://aloha-aha.github.io/mimi-us
 ## 파일
 
 - `index.html` — 앱 본체(단일 파일, 외부 CDN 없음)
-- `manifest.json` · `sw.js` — PWA 설치·오프라인
+- `manifest.json` · `sw.js` — PWA 설치·오프라인 (캐시 `mimi-us-sticker-hub-v2`)
+- `icon-book-192.png` · `icon-book-512.png` · `icon-book-maskable-192/512.png` · `apple-touch-icon-v2.png` — KDP 1권 표지 `Graceful days with MiMi`(JiSan) 기반 앱 아이콘. `any`(정사각)와 `maskable`(가장자리 여백) 분리
+- `assets/img/book_cover_v2.jpg` — 1권 표지 썸네일(상단 헤더용, 480×768)
 - `assets/img/` — 캘리포니아·콜로라도 시안(WebP), 오리지널 16종 시트
 - `assets/gifs/originals/` — GIF 5종 원본(480×480, 각 1.8~2.9MB)
 - `assets/gifs/prev_*.webp` — 갤러리용 움직이는 WebP 미리보기(각 100~240KB)

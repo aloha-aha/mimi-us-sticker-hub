@@ -6,9 +6,10 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFD9E8">
 <meta name="description" content="미미 미국 횡단 스티커 허브 — 1단계 무료(WhatsApp·GIPHY)부터 2단계 유료(Etsy·Gumroad), 3단계 확장(iMessage)까지, 13개 주 로드맵과 마켓 규격을 한 화면에서.">
-<link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json?v=2">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-book-192.png?v=2">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-book-512.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-v2.png?v=2">
 <title>MiMi US Sticker Hub · 미미 미국 횡단 스티커 허브</title>
 <style>
 :root{
@@ -62,7 +63,10 @@ img{max-width:100%;height:auto}
 .topbar{position:sticky;top:0;z-index:40;background:rgba(255,250,252,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .topbar-in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
-.brand img{width:42px;height:42px;border-radius:13px;box-shadow:0 2px 8px rgba(200,120,160,.25);flex:0 0 auto}
+.brand .brand-ico{width:42px;height:42px;border-radius:13px;box-shadow:0 2px 8px rgba(200,120,160,.25);flex:0 0 auto}
+.brand .brand-book{width:34px;height:54px;border-radius:6px;flex:0 0 auto;object-fit:cover;background:#fff;margin-left:2px;
+  box-shadow:0 2px 7px rgba(160,70,115,.26),0 0 0 1px rgba(255,255,255,.9);transform:rotate(-1.5deg)}
+@media(max-width:560px){.brand .brand-book{width:26px;height:42px;border-radius:4px}}
 .brand-t{display:flex;flex-direction:column;min-width:0}
 .brand-t strong{font-size:16px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand-t small{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -281,11 +285,13 @@ footer b{color:var(--pink-d)}
 <header class="topbar">
   <div class="wrap topbar-in">
     <div class="brand">
-      <img src="icon-192.png" alt="훌라 미미 아이콘" width="42" height="42">
+      <img class="brand-ico" src="icon-book-192.png?v=2" alt="「Graceful days with MiMi」 표지 아이콘" width="42" height="42">
       <div class="brand-t">
         <strong>MiMi US Sticker Hub</strong>
         <small>미미 미국 횡단 스티커 허브 · JiSan</small>
       </div>
+      <img class="brand-book" src="assets/img/book_cover_v2.jpg?v=2" width="30" height="48"
+           alt="1권 표지 — Graceful days with MiMi" title="1권 표지 · Graceful days with MiMi (JiSan)">
     </div>
     <button class="btn btn-primary btn-sm" id="goReport" type="button">📤 알로하~♡</button>
   </div>

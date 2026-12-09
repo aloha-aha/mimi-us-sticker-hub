@@ -5,8 +5,10 @@
  */
 'use strict';
 
-var CACHE = 'mimi-us-sticker-hub-v1';
-var CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+var CACHE = 'mimi-us-sticker-hub-v2';
+var CORE = ['./', './index.html', './manifest.json',
+            './icon-book-192.png', './icon-book-512.png', './apple-touch-icon-v2.png',
+            './assets/img/book_cover_v2.jpg'];
 
 self.addEventListener('install', function (event) {
   self.skipWaiting();
